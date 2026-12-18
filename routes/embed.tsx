@@ -37,7 +37,8 @@ export const embed = async (c: Context, next: () => Promise<void>) => {
     <html lang="ja">
       <head>
         <meta charset="utf-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="viewport"
+          content="width=device-width, initial-scale=1, interactive-widget=resizes-content" />
         <meta name="robots" content="noindex" />
         <link rel="canonical" href="${canonical}" />
         <title>${heading}</title>
