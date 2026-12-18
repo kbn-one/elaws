@@ -36,7 +36,8 @@ export function head(metas: Metas) {
     <meta name="twitter:title" content="${metas.title}" />
     <meta name="twitter:description" content="${metas.description}" />
     <meta name="twitter:image" content="${metas.image}" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="viewport"
+      content="width=device-width, initial-scale=1, interactive-widget=resizes-content" />
     <link rel="mask-icon" href="/favicon.svg" color="pink" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   `;
